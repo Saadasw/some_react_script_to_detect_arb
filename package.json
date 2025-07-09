@@ -1,0 +1,17 @@
+{
+  "name": "chain",
+  "version": "1.0.0",
+  "main": "mem.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@flashbots/ethers-provider-bundle": "^1.0.0",
+    "@uniswap/v2-sdk": "^4.15.2",
+    "ethers": "^6.7.1"
+  }
+}
