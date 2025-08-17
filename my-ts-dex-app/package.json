@@ -17,6 +17,7 @@
   "dependencies": {
     "@uniswap/sdk": "^3.0.3",
     "@uniswap/v2-sdk": "^4.15.2",
+    "ether": "^0.0.9",
     "ethers": "^6.15.0"
   }
 }
